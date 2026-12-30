@@ -1,0 +1,21 @@
+# (EN) Look of the app. Streamlit reads this file by itself when it starts.
+# (PT) Aparência do app. O Streamlit lê este arquivo sozinho ao iniciar.
+
+# (EN) The fonts come from Google Fonts. Without internet, the app uses the standard font of the system.
+# (PT) As fontes vêm do Google Fonts. Sem internet, o app usa a fonte padrão do sistema.
+
+[theme]
+base = "dark"
+primaryColor = "#10a56a"
+backgroundColor = "#0e1511"
+secondaryBackgroundColor = "#18221c"
+textColor = "#e6ece8"
+borderColor = "#34473c"
+showWidgetBorder = true
+font = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap, sans-serif"
+headingFont = "'Space Grotesk':https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap, sans-serif"
+
+[theme.sidebar]
+backgroundColor = "#111a15"
+secondaryBackgroundColor = "#18221c"
+font = "'Space Grotesk':https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap, sans-serif"
